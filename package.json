@@ -6,8 +6,8 @@
     "changelog": "node scripts/update-changelog.js"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^3.0.58",
+    "@ai-sdk/anthropic": "^3.0.150",
     "@dotenvx/dotenvx": "^1.55.1",
-    "ai": "^6.0.116"
+    "ai": "^6.0.353"
   }
 }
