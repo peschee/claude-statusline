@@ -2,12 +2,11 @@
 
 Custom status line for [Claude Code](https://docs.anthropic.com/en/docs/claude-code).
 
-Displays model, git branch, diff stats, last commit, context usage, session duration, and cost.
+Displays model, working directory, context usage, lines changed in the session, session duration, cost, and the logged-in account.
 
 ```
-[Opus 4.6] my-project:main | +42/-7
-[a1b2c3d] Fix widget rendering in dark mode
-[████████░░░░░░░░░░░░░░] 36% | 363k / 1.0M | 1h23m | $4.50
+[Opus 5.5] …/Projects/private/claude-statusline
+[■■■■■■■□□□□□□□□□□□□□□□□□□□□□□□] 25% | 750k free | ✎ +5473/-1424 | 31h0m | $193.34 | you@example.com
 ```
 
 See the [official status line documentation](https://docs.anthropic.com/en/docs/claude-code/statusline) for details on the feature and available data fields.

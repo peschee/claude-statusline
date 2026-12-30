@@ -1,7 +1,7 @@
 SHELL_FILES := $(shell find . -name '*.sh' -type f)
 STATUSLINE_SCRIPT ?= ./statusline-command.sh
 
-MOCK_JSON := {"model":{"display_name":"Opus 4.6"},"workspace":{"current_dir":"$(CURDIR)"},"context_window":{"used_percentage":42.5,"context_window_size":1000000},"cost":{"total_duration_ms":5400000,"total_cost_usd":1.23}}
+MOCK_JSON := {"model":{"display_name":"Opus 5.5"},"workspace":{"current_dir":"$(CURDIR)"},"context_window":{"total_input_tokens":250000,"context_window_size":1000000},"cost":{"total_duration_ms":111600000,"total_cost_usd":193.34,"total_lines_added":5473,"total_lines_removed":1424}}
 
 .PHONY: lint
 lint:
