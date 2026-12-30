@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-30
+
+### Added
+
+- Working directory next to the model name, shortened to the last three folders when the path is long
+- Free context tokens next to the context percentage
+
+### Changed
+
+- Status line now has two lines instead of three
+- Context bar is wider, and the percentage is calculated from token counts against the full context window
+- `+/-` now counts lines changed in the session instead of the git diff
+
+### Removed
+
+- Git branch, last commit and used/total token counts
+
 ## [1.4.0] - 2026-08-28
 
 ### Added
@@ -89,7 +106,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Custom Claude Code statusline displaying model, git branch, diff stats, last commit, context usage, session duration, and cost
 - Install script with automatic `settings.json` patching
 
-[Unreleased]: https://github.com/peschee/claude-statusline/compare/v1.4.0...HEAD
+[Unreleased]: https://github.com/peschee/claude-statusline/compare/v1.5.0...HEAD
+[1.5.0]: https://github.com/peschee/claude-statusline/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/peschee/claude-statusline/compare/v1.3.2...v1.4.0
 [1.3.2]: https://github.com/peschee/claude-statusline/compare/v1.3.1...v1.3.2
 [1.3.1]: https://github.com/peschee/claude-statusline/compare/v1.3.0...v1.3.1
