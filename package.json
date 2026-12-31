@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^3.0.58",
-    "@dotenvx/dotenvx": "^1.55.1",
+    "@dotenvx/dotenvx": "^2.38.2",
     "ai": "^6.0.116"
   }
 }
